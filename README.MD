@@ -4,8 +4,6 @@
 
 I'm a software engineering student based in Bucharest, Romania, interested in building reliable applications and exploring backend architecture, distributed systems, and cloud infrastructure.
 
-I enjoy working across the stack, from designing APIs and data models to building user interfaces and deploying applications.
-
 [LinkedIn](https://www.linkedin.com/in/david-leonard-iosub-092704392/) · [Portfolio](https://iosubdavid.app) · [Email](mailto:iosubdavid7@gmail.com)
 
 ## Tech Stack
